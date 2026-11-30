@@ -1,65 +1,57 @@
 {
- "as_of": "2026-11-27",
- "fetched_at": "2026-11-28T06:17:53+08:00",
+ "as_of": "2026-11-30",
+ "fetched_at": "2026-12-01T06:19:01+08:00",
  "source": "Rallies get_options_flow_summary_for_ticker (min premium 25000, spreads excluded, latest session)",
  "tickers": {
   "SIL": {
-   "date": "2026-11-27",
-   "trades": 3,
-   "call_prem": 333980,
-   "put_prem": 44500,
-   "bull": 265980,
-   "bear": 0,
-   "neutral": 112500,
-   "net": 265980,
-   "iv": 0.5749
+   "date": "2026-11-30",
+   "trades": 7,
+   "call_prem": 873490,
+   "put_prem": 1086665,
+   "bull": 1086665,
+   "bear": 873490,
+   "neutral": 0,
+   "net": 213175,
+   "iv": 0.5607
   },
   "GDX": {
-   "date": "2026-11-27",
-   "trades": 123,
-   "call_prem": 16843326,
-   "put_prem": 1499468,
-   "bull": 6298528,
-   "bear": 10680003,
-   "neutral": 1364263,
-   "net": -4381475,
-   "iv": 0.5195
+   "date": "2026-11-30",
+   "trades": 112,
+   "call_prem": 9489616,
+   "put_prem": 3136864,
+   "bull": 5210821,
+   "bear": 6295442,
+   "neutral": 1120217,
+   "net": -1084621,
+   "iv": 0.466
   },
   "IGV": {
-   "date": "2026-11-27",
-   "trades": 14,
-   "call_prem": 553093,
-   "put_prem": 32736,
-   "bull": 342913,
-   "bear": 203116,
-   "neutral": 39800,
-   "net": 139797,
-   "iv": 0.3856
+   "date": "2026-11-30",
+   "trades": 48,
+   "call_prem": 2881578,
+   "put_prem": 2088231,
+   "bull": 2202278,
+   "bear": 2655628,
+   "neutral": 111903,
+   "net": -453350,
+   "iv": 0.3477
   },
   "BOTZ": {
    "trades": 0
   },
   "QTUM": {
-   "date": "2026-11-20",
-   "trades": 4,
-   "call_prem": 0,
-   "put_prem": 376420,
-   "bull": 218210,
-   "bear": 158210,
-   "neutral": 0,
-   "net": 60000,
-   "iv": 0.4893
+   "trades": 0
   },
   "KWEB": {
-   "date": "2026-11-27",
-   "trades": 24,
-   "call_prem": 3336862,
-   "put_prem": 54404,
-   "bull": 2734243,
-   "bear": 585443,
-   "neutral": 71580,
-   "net": 2148800,
-   "iv": 0.3955
+   "date": "2026-11-30",
+   "trades": 32,
+   "call_prem": 2699654,
+   "put_prem": 79832,
+   "bull": 967360,
+   "bear": 1779996,
+   "neutral": 32130,
+   "net": -812636,
+   "iv": 0.4286
   },
   "SLX": {
    "trades": 0
@@ -76,59 +68,59 @@
    "iv": 0.9794
   },
   "TAN": {
-   "date": "2026-11-25",
+   "date": "2026-11-30",
    "trades": 1,
-   "call_prem": 0,
-   "put_prem": 170170,
-   "bull": 170170,
-   "bear": 0,
-   "neutral": 0,
-   "net": 170170,
-   "iv": 0.4736
-  },
-  "IWF": {
-   "date": "2026-11-27",
-   "trades": 2,
-   "call_prem": 78359,
+   "call_prem": 52000,
    "put_prem": 0,
-   "bull": 50994,
-   "bear": 27365,
+   "bull": 0,
+   "bear": 52000,
    "neutral": 0,
-   "net": 23629,
-   "iv": 0.2931
+   "net": -52000,
+   "iv": 0.4069
+  },
+  "SPY": {
+   "date": "2026-11-30",
+   "trades": 961,
+   "call_prem": 303081979,
+   "put_prem": 240274282,
+   "bull": 219829030,
+   "bear": 300854664,
+   "neutral": 22672567,
+   "net": -81025634,
+   "iv": 0.2523
   },
   "SMH": {
-   "date": "2026-11-27",
-   "trades": 255,
-   "call_prem": 20133418,
-   "put_prem": 29262926,
-   "bull": 24329217,
-   "bear": 23602637,
-   "neutral": 1464490,
-   "net": 726580,
-   "iv": 0.6298
+   "date": "2026-11-30",
+   "trades": 353,
+   "call_prem": 34595035,
+   "put_prem": 61163324,
+   "bull": 58348254,
+   "bear": 34992905,
+   "neutral": 2417200,
+   "net": 23355349,
+   "iv": 0.5997
   },
   "XLU": {
-   "date": "2026-11-27",
-   "trades": 1,
-   "call_prem": 57200,
-   "put_prem": 0,
-   "bull": 0,
-   "bear": 57200,
+   "date": "2026-11-30",
+   "trades": 7,
+   "call_prem": 28371,
+   "put_prem": 403823,
+   "bull": 58516,
+   "bear": 373678,
    "neutral": 0,
-   "net": -57200,
-   "iv": 0.1863
+   "net": -315162,
+   "iv": 0.1723
   },
   "COPX": {
-   "date": "2026-11-27",
-   "trades": 1,
-   "call_prem": 0,
-   "put_prem": 28250,
-   "bull": 0,
-   "bear": 28250,
+   "date": "2026-11-30",
+   "trades": 3,
+   "call_prem": 91600,
+   "put_prem": 124000,
+   "bull": 215600,
+   "bear": 0,
    "neutral": 0,
-   "net": -28250,
-   "iv": 0.6115
+   "net": 215600,
+   "iv": 0.5802
   },
   "PHO": {
    "trades": 0
@@ -144,30 +136,215 @@
    "net": -348060,
    "iv": 1.6807
   },
-  "WCLD": {
-   "trades": 0
+  "XBI": {
+   "date": "2026-11-30",
+   "trades": 42,
+   "call_prem": 1454696,
+   "put_prem": 1627546,
+   "bull": 1889511,
+   "bear": 913578,
+   "neutral": 279153,
+   "net": 975933,
+   "iv": 0.3474
   },
   "CIBR": {
-   "date": "2026-11-24",
-   "trades": 1,
-   "call_prem": 150770,
-   "put_prem": 0,
-   "bull": 0,
-   "bear": 150770,
+   "date": "2026-11-30",
+   "trades": 8,
+   "call_prem": 542052,
+   "put_prem": 350000,
+   "bull": 516442,
+   "bear": 375610,
    "neutral": 0,
-   "net": -150770,
-   "iv": 0.344
+   "net": 140832,
+   "iv": 0.4176
   },
-  "XBI": {
+  "OIH": {
+   "date": "2026-11-30",
+   "trades": 3,
+   "call_prem": 0,
+   "put_prem": 222460,
+   "bull": 222460,
+   "bear": 0,
+   "neutral": 0,
+   "net": 222460,
+   "iv": 0.4244
+  },
+  "XLE": {
+   "date": "2026-11-30",
+   "trades": 44,
+   "call_prem": 1894172,
+   "put_prem": 2333529,
+   "bull": 3049497,
+   "bear": 1077936,
+   "neutral": 100268,
+   "net": 1971561,
+   "iv": 0.2744
+  },
+  "XRT": {
+   "date": "2026-11-30",
+   "trades": 4,
+   "call_prem": 0,
+   "put_prem": 159487,
+   "bull": 159487,
+   "bear": 0,
+   "neutral": 0,
+   "net": 159487,
+   "iv": 0.297
+  },
+  "IYT": {
+   "trades": 0
+  },
+  "XLK": {
+   "date": "2026-11-30",
+   "trades": 42,
+   "call_prem": 1635901,
+   "put_prem": 1420748,
+   "bull": 1370166,
+   "bear": 1485093,
+   "neutral": 201390,
+   "net": -114927,
+   "iv": 0.3325
+  },
+  "XLF": {
+   "date": "2026-11-30",
+   "trades": 65,
+   "call_prem": 1334967,
+   "put_prem": 4082215,
+   "bull": 2921851,
+   "bear": 2226846,
+   "neutral": 268485,
+   "net": 695005,
+   "iv": 0.2121
+  },
+  "XLI": {
+   "date": "2026-11-30",
+   "trades": 33,
+   "call_prem": 2242806,
+   "put_prem": 3725007,
+   "bull": 4668508,
+   "bear": 1190625,
+   "neutral": 108680,
+   "net": 3477883,
+   "iv": 0.2344
+  },
+  "XLB": {
+   "date": "2026-11-30",
+   "trades": 2,
+   "call_prem": 25515,
+   "put_prem": 47360,
+   "bull": 72875,
+   "bear": 0,
+   "neutral": 0,
+   "net": 72875,
+   "iv": 0.2221
+  },
+  "XLY": {
+   "date": "2026-11-30",
+   "trades": 7,
+   "call_prem": 213661,
+   "put_prem": 445208,
+   "bull": 445208,
+   "bear": 165781,
+   "neutral": 47880,
+   "net": 279427,
+   "iv": 0.2599
+  },
+  "XLV": {
+   "date": "2026-11-30",
+   "trades": 25,
+   "call_prem": 1838779,
+   "put_prem": 822708,
+   "bull": 758310,
+   "bear": 1903177,
+   "neutral": 0,
+   "net": -1144867,
+   "iv": 0.2144
+  },
+  "XLC": {
+   "date": "2026-11-30",
+   "trades": 5,
+   "call_prem": 120209,
+   "put_prem": 80747,
+   "bull": 163756,
+   "bear": 37200,
+   "neutral": 0,
+   "net": 126556,
+   "iv": 0.2464
+  },
+  "XLP": {
+   "date": "2026-11-30",
+   "trades": 64,
+   "call_prem": 1433190,
+   "put_prem": 4394982,
+   "bull": 1929596,
+   "bear": 3598464,
+   "neutral": 300112,
+   "net": -1668868,
+   "iv": 0.1971
+  },
+  "XLRE": {
+   "trades": 0
+  },
+  "ICLN": {
+   "trades": 0
+  },
+  "GLD": {
+   "date": "2026-11-30",
+   "trades": 222,
+   "call_prem": 21517417,
+   "put_prem": 11828655,
+   "bull": 18959937,
+   "bear": 12110838,
+   "neutral": 2275297,
+   "net": 6849099,
+   "iv": 0.2722
+  },
+  "SLV": {
+   "date": "2026-11-30",
+   "trades": 178,
+   "call_prem": 11315807,
+   "put_prem": 9496225,
+   "bull": 12749349,
+   "bear": 6433874,
+   "neutral": 1628809,
+   "net": 6315475,
+   "iv": 0.5097
+  },
+  "QQQ": {
+   "date": "2026-11-30",
+   "trades": 897,
+   "call_prem": 416343246,
+   "put_prem": 179521794,
+   "bull": 303944784,
+   "bear": 274002525,
+   "neutral": 17917731,
+   "net": 29942259,
+   "iv": 0.3525
+  },
+  "IWM": {
+   "date": "2026-11-30",
+   "trades": 754,
+   "call_prem": 66657849,
+   "put_prem": 53142854,
+   "bull": 58185701,
+   "bear": 53175972,
+   "neutral": 8439030,
+   "net": 5009729,
+   "iv": 0.1917
+  },
+  "IWF": {
    "date": "2026-11-27",
-   "trades": 13,
-   "call_prem": 395939,
-   "put_prem": 441730,
-   "bull": 355740,
-   "bear": 447929,
-   "neutral": 34000,
-   "net": -92189,
-   "iv": 0.3757
+   "trades": 2,
+   "call_prem": 78359,
+   "put_prem": 0,
+   "bull": 50994,
+   "bear": 27365,
+   "neutral": 0,
+   "net": 23629,
+   "iv": 0.2931
+  },
+  "WCLD": {
+   "trades": 0
   },
   "ITA": {
    "date": "2026-11-27",
@@ -182,191 +359,6 @@
   },
   "PAVE": {
    "trades": 0
-  },
-  "OIH": {
-   "date": "2026-11-25",
-   "trades": 2,
-   "call_prem": 0,
-   "put_prem": 105548,
-   "bull": 105548,
-   "bear": 0,
-   "neutral": 0,
-   "net": 105548,
-   "iv": 0.4336
-  },
-  "XLE": {
-   "date": "2026-11-27",
-   "trades": 30,
-   "call_prem": 2778174,
-   "put_prem": 639516,
-   "bull": 1096231,
-   "bear": 2270009,
-   "neutral": 51450,
-   "net": -1173778,
-   "iv": 0.3046
-  },
-  "XRT": {
-   "date": "2026-11-27",
-   "trades": 6,
-   "call_prem": 0,
-   "put_prem": 300837,
-   "bull": 187361,
-   "bear": 65788,
-   "neutral": 47688,
-   "net": 121573,
-   "iv": 0.3091
-  },
-  "IYT": {
-   "trades": 0
-  },
-  "XLK": {
-   "date": "2026-11-27",
-   "trades": 22,
-   "call_prem": 1461801,
-   "put_prem": 926317,
-   "bull": 1511574,
-   "bear": 571684,
-   "neutral": 304860,
-   "net": 939890,
-   "iv": 0.3865
-  },
-  "XLF": {
-   "date": "2026-11-27",
-   "trades": 17,
-   "call_prem": 738841,
-   "put_prem": 481425,
-   "bull": 728118,
-   "bear": 438900,
-   "neutral": 53248,
-   "net": 289218,
-   "iv": 0.215
-  },
-  "XLI": {
-   "date": "2026-11-27",
-   "trades": 2,
-   "call_prem": 45835,
-   "put_prem": 51072,
-   "bull": 96907,
-   "bear": 0,
-   "neutral": 0,
-   "net": 96907,
-   "iv": 0.2564
-  },
-  "XLB": {
-   "date": "2026-11-24",
-   "trades": 1,
-   "call_prem": 0,
-   "put_prem": 700000,
-   "bull": 0,
-   "bear": 700000,
-   "neutral": 0,
-   "net": -700000,
-   "iv": 0.2283
-  },
-  "XLY": {
-   "date": "2026-11-27",
-   "trades": 22,
-   "call_prem": 18249900,
-   "put_prem": 2551477,
-   "bull": 6773927,
-   "bear": 14027450,
-   "neutral": 0,
-   "net": -7253523,
-   "iv": 0.2718
-  },
-  "XLV": {
-   "date": "2026-11-27",
-   "trades": 25,
-   "call_prem": 2806078,
-   "put_prem": 1200425,
-   "bull": 2072557,
-   "bear": 1933946,
-   "neutral": 0,
-   "net": 138611,
-   "iv": 2.4772
-  },
-  "XLC": {
-   "date": "2026-11-25",
-   "trades": 9,
-   "call_prem": 248100,
-   "put_prem": 243275,
-   "bull": 304760,
-   "bear": 96615,
-   "neutral": 90000,
-   "net": 208145,
-   "iv": 0.3315
-  },
-  "XLP": {
-   "date": "2026-11-27",
-   "trades": 20,
-   "call_prem": 412640,
-   "put_prem": 1060677,
-   "bull": 883449,
-   "bear": 95868,
-   "neutral": 494000,
-   "net": 787581,
-   "iv": 0.2101
-  },
-  "XLRE": {
-   "trades": 0
-  },
-  "ICLN": {
-   "trades": 0
-  },
-  "GLD": {
-   "date": "2026-11-27",
-   "trades": 386,
-   "call_prem": 27781145,
-   "put_prem": 20938084,
-   "bull": 21475036,
-   "bear": 23713271,
-   "neutral": 3530922,
-   "net": -2238235,
-   "iv": 0.2965
-  },
-  "SLV": {
-   "date": "2026-11-27",
-   "trades": 172,
-   "call_prem": 10569695,
-   "put_prem": 2460185,
-   "bull": 7606078,
-   "bear": 4639064,
-   "neutral": 784738,
-   "net": 2967014,
-   "iv": 0.5331
-  },
-  "SPY": {
-   "date": "2026-11-27",
-   "trades": 962,
-   "call_prem": 270976796,
-   "put_prem": 138073566,
-   "bull": 181596309,
-   "bear": 203470446,
-   "neutral": 23983607,
-   "net": -21874137,
-   "iv": 0.3026
-  },
-  "QQQ": {
-   "date": "2026-11-27",
-   "trades": 936,
-   "call_prem": 169245986,
-   "put_prem": 167920576,
-   "bull": 143481794,
-   "bear": 169423651,
-   "neutral": 24261117,
-   "net": -25941857,
-   "iv": 0.3158
-  },
-  "IWM": {
-   "date": "2026-11-27",
-   "trades": 491,
-   "call_prem": 17811561,
-   "put_prem": 52802388,
-   "bull": 24119144,
-   "bear": 41735919,
-   "neutral": 4758886,
-   "net": -17616775,
-   "iv": 0.2736
   }
  }
 }
