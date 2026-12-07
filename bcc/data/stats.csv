@@ -1,9 +1,9 @@
-BCC forward-test stats | data asof 2026-12-05T03:40:40+00:00 | last completed session 2026-12-04
+BCC forward-test stats | data asof 2026-12-07T22:40:37+00:00 | last completed session 2026-12-07
 Category,N_Logged,N_5D,WinRate_5D,AvgRet_5D,AvgVsSPY_5D,BeatSPY%_5D,AvgNextOpenNet_5D,N_10D,WinRate_10D,AvgRet_10D,AvgVsSPY_10D,BeatSPY%_10D,AvgNextOpenNet_10D,N_20D,WinRate_20D,AvgRet_20D,AvgVsSPY_20D,BeatSPY%_20D,AvgNextOpenNet_20D
-Uptrend MA50,176,176,42.6,-1.61,-1.41,38.6,-1.72,169,22.5,-6.78,-5.02,24.3,-6.75,144,13.2,-15.79,-12.44,18.1,-15.73
-Golden Cross,284,273,46.5,-0.31,-0.5,45.1,-0.36,263,54.8,-0.66,-0.54,51.7,-0.69,259,55.2,-2.19,-0.91,59.1,-2.23
-Bull Flag Watch,226,217,49.3,-0.82,-0.67,48.8,-0.78,214,48.6,-1.8,-1.43,50.0,-1.71,194,34.0,-6.81,-5.49,37.6,-6.75
-Breakout Watch (EOD),108,91,51.6,-0.29,-0.54,51.6,-0.36,85,29.4,-7.5,-5.33,31.8,-7.82,61,27.9,-12.42,-10.22,34.4,-12.6
-Performance: Strong Buy,267,247,45.3,-1.71,-1.66,41.7,-1.45,236,33.9,-4.68,-3.82,39.4,-4.37,197,34.5,-9.91,-8.03,38.1,-9.76
-Performance: Buy,282,265,45.3,-1.45,-1.44,40.8,-1.34,257,34.2,-4.38,-3.49,39.3,-4.23,221,26.7,-8.83,-6.95,33.9,-8.68
+Uptrend MA50,176,176,42.6,-1.61,-1.41,38.6,-1.72,174,24.1,-6.27,-4.7,25.9,-6.39,151,15.9,-14.33,-11.04,21.2,-14.31
+Golden Cross,287,275,46.2,-0.36,-0.53,44.7,-0.41,265,54.7,-0.64,-0.55,51.7,-0.69,259,55.2,-2.19,-0.91,59.1,-2.23
+Bull Flag Watch,228,221,49.3,-0.77,-0.58,49.3,-0.71,215,48.8,-1.74,-1.4,50.2,-1.65,195,34.4,-6.77,-5.44,37.9,-6.71
+Breakout Watch (EOD),108,96,51.0,-0.26,-0.42,52.1,-0.38,85,29.4,-7.5,-5.33,31.8,-7.82,75,29.3,-10.34,-8.19,36.0,-10.82
+Performance: Strong Buy,273,251,45.4,-1.67,-1.6,42.2,-1.41,237,34.2,-4.65,-3.82,39.2,-4.35,200,35.0,-9.63,-7.75,39.0,-9.48
+Performance: Buy,286,270,45.6,-1.36,-1.31,41.5,-1.24,258,34.5,-4.35,-3.48,39.1,-4.19,228,27.2,-8.63,-6.74,34.2,-8.53
 "Notes: rows flagged PARTIAL-BAR (logged from an intraday bar) are excluded. Categories with N < 20 at a horizon are insufficient sample. NextOpenNet = entry at next session open, exit at close h sessions after the signal day, minus 10 bps round-trip.",,,,,,,,,,,,,,,,,,,
