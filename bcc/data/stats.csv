@@ -1,4 +1,4 @@
-BCC forward-test stats | data asof 2026-12-10T22:40:40+00:00 | last completed session 2026-12-10
+BCC forward-test stats | data asof 2026-12-11T11:40:45+00:00 | last completed session 2026-12-10
 Category,N_Logged,N_5D,WinRate_5D,AvgRet_5D,AvgVsSPY_5D,BeatSPY%_5D,AvgNextOpenNet_5D,N_10D,WinRate_10D,AvgRet_10D,AvgVsSPY_10D,BeatSPY%_10D,AvgNextOpenNet_10D,N_20D,WinRate_20D,AvgRet_20D,AvgVsSPY_20D,BeatSPY%_20D,AvgNextOpenNet_20D
 Uptrend MA50,177,176,42.6,-1.61,-1.41,38.6,-1.72,176,24.4,-6.19,-4.64,26.1,-6.31,156,16.7,-13.6,-10.26,21.8,-13.6
 Golden Cross,296,281,45.2,-0.54,-0.65,44.8,-0.58,271,53.5,-0.76,-0.67,50.6,-0.81,259,55.2,-2.19,-0.91,59.1,-2.23
