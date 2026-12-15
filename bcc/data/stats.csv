@@ -1,9 +1,9 @@
-BCC forward-test stats | data asof 2026-12-14T22:40:42+00:00 | last completed session 2026-12-14
+BCC forward-test stats | data asof 2026-12-15T16:00:51+00:00 | last completed session 2026-12-14
 Category,N_Logged,N_5D,WinRate_5D,AvgRet_5D,AvgVsSPY_5D,BeatSPY%_5D,AvgNextOpenNet_5D,N_10D,WinRate_10D,AvgRet_10D,AvgVsSPY_10D,BeatSPY%_10D,AvgNextOpenNet_10D,N_20D,WinRate_20D,AvgRet_20D,AvgVsSPY_20D,BeatSPY%_20D,AvgNextOpenNet_20D
 Uptrend MA50,179,176,42.6,-1.61,-1.41,38.6,-1.72,176,24.4,-6.19,-4.64,26.1,-6.31,159,17.6,-13.06,-9.65,22.6,-13.07
 Golden Cross,302,287,44.9,-0.59,-0.63,45.6,-0.61,275,52.7,-0.88,-0.74,49.8,-0.95,259,55.2,-2.19,-0.91,59.1,-2.23
-Bull Flag Watch,242,230,47.4,-0.9,-0.6,49.6,-0.81,221,48.9,-1.37,-0.96,51.1,-1.25,207,34.8,-5.92,-4.34,39.6,-5.85
-Breakout Watch (EOD),116,107,46.7,-1.13,-0.81,49.5,-1.1,96,30.2,-6.75,-4.59,35.4,-6.91,82,28.0,-10.86,-8.54,35.4,-11.02
-Performance: Strong Buy,305,270,45.6,-1.89,-1.62,42.6,-1.6,250,34.8,-4.31,-3.45,39.6,-4.04,216,35.2,-9.28,-7.12,40.3,-9.03
-Performance: Buy,307,287,42.9,-1.69,-1.56,40.1,-1.57,276,35.9,-3.98,-3.03,40.9,-3.82,243,26.3,-8.62,-6.6,34.6,-8.52
+Bull Flag Watch,242,230,47.4,-0.9,-0.61,49.6,-0.82,221,48.9,-1.37,-0.96,51.1,-1.25,207,34.8,-5.92,-4.34,39.1,-5.85
+Breakout Watch (EOD),113,107,46.7,-1.13,-0.81,49.5,-1.1,96,30.2,-6.75,-4.59,35.4,-6.91,82,28.0,-10.86,-8.54,35.4,-11.02
+Performance: Strong Buy,303,268,45.9,-1.83,-1.56,42.9,-1.53,248,35.1,-4.29,-3.44,39.9,-4.01,215,35.3,-9.24,-7.12,40.5,-8.99
+Performance: Buy,301,287,42.9,-1.69,-1.56,40.1,-1.57,276,35.9,-3.98,-3.04,40.6,-3.82,243,26.3,-8.62,-6.6,34.6,-8.52
 "Notes: rows flagged PARTIAL-BAR (logged from an intraday bar) are excluded. Categories with N < 20 at a horizon are insufficient sample. NextOpenNet = entry at next session open, exit at close h sessions after the signal day, minus 10 bps round-trip.",,,,,,,,,,,,,,,,,,,
