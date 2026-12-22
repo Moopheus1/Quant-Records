@@ -1225,10 +1225,10 @@ Date,Category,Ticker,EntryPrice,Fwd5D_Ret%,Fwd5D_Status,Fwd10D_Ret%,Fwd10D_Statu
 2026-11-19,Performance: Buy,MCD,272.35,3.77,UP,4.51,UP,3.78,UP,,2.03,2.33,2.81,3.06,2.18,2.34
 2026-11-19,Performance: Buy,NET,303.68,-2.27,DOWN,26.45,UP,23.41,UP,,-4.01,-1.17,24.75,27.9,21.81,24.82
 2026-11-20,Uptrend MA50,BB,7.77,22.91,UP,31.79,UP,72.2,UP,,16.66,14.96,27.25,23.27,66.15,61.1
-2026-11-20,Uptrend MA50,MSFT,484.52,0.55,UP,-5.36,DOWN,-5.3,DOWN,,-5.7,-3.83,-9.9,-9.48,-11.35,-9.43
+2026-11-20,Uptrend MA50,MSFT,484.52,0.55,UP,-5.36,DOWN,-5.3,DOWN,,-5.7,-3.83,-9.9,-9.48,-11.36,-9.43
 2026-11-20,Uptrend MA50,PFE,27.4,4.34,UP,5.55,UP,-4.76,DOWN,,-1.91,3.67,1.01,4.87,-10.81,-5.38
 2026-11-20,Uptrend MA50,PYPL,53.29,11.02,UP,8.54,UP,3.97,UP,,4.77,9.08,4.0,6.65,-2.08,2.15
-2026-11-20,Uptrend MA50,ZETA,29.51,16.4,UP,13.66,UP,31.51,UP,,10.15,7.14,9.11,4.61,25.47,21.07
+2026-11-20,Uptrend MA50,ZETA,29.51,16.4,UP,13.66,UP,31.51,UP,,10.15,7.14,9.11,4.61,25.46,21.07
 2026-11-20,Golden Cross,TSLA,345.82,19.64,UP,6.45,UP,13.18,UP,,13.39,10.3,1.91,-1.87,7.13,4.35
 2026-11-20,Golden Cross,WMT,127.95,1.63,UP,-1.74,DOWN,-4.96,DOWN,,-4.62,2.58,-6.28,-0.83,-11.01,-4.08
 2026-11-20,Bull Flag Watch,SPOT,577.03,7.89,UP,10.84,UP,5.92,UP,,1.64,7.38,6.3,10.32,-0.13,5.42
@@ -1346,11 +1346,11 @@ Date,Category,Ticker,EntryPrice,Fwd5D_Ret%,Fwd5D_Status,Fwd10D_Ret%,Fwd10D_Statu
 2026-12-07,Bull Flag Watch,AAPL,349.46,-4.8,DOWN,-2.16,DOWN,,,,-1.52,-5.22,-3.6,-2.59,,
 2026-12-07,Bull Flag Watch,ZETA,33.54,-0.78,DOWN,15.71,UP,,,,2.51,-1.46,14.27,14.93,,
 2026-12-07,Performance: Strong Buy,BB,10.24,4.1,UP,30.66,UP,,,,7.39,1.81,29.22,27.82,,
-2026-12-07,Performance: Strong Buy,BUG,55.49,-4.33,DOWN,8.94,UP,,,,-1.04,-5.35,7.5,7.79,,
+2026-12-07,Performance: Strong Buy,BUG,55.49,-4.33,DOWN,8.94,UP,,,,-1.04,-5.35,7.49,7.79,,
 2026-12-07,Performance: Strong Buy,CELH,35.69,-3.25,DOWN,-4.51,DOWN,,,,0.04,-2.75,-5.95,-4.02,,
 2026-12-07,Performance: Strong Buy,IBM,268.08,1.0,UP,5.02,UP,,,,4.28,0.61,3.57,4.62,,
 2026-12-07,Performance: Strong Buy,MCD,284.07,1.21,UP,-0.89,DOWN,,,,4.5,1.31,-2.33,-0.79,,
-2026-12-07,Performance: Buy,CRWD,245.47,-7.39,DOWN,4.34,UP,,,,-4.1,-8.32,2.9,3.31,,
+2026-12-07,Performance: Buy,CRWD,245.47,-7.39,DOWN,4.33,UP,,,,-4.1,-8.32,2.89,3.3,,
 2026-12-07,Performance: Buy,HACK,138.59,-3.15,DOWN,8.8,UP,,,,0.14,-3.71,7.35,8.17,,
 2026-12-07,Performance: Buy,S,32.22,-5.87,DOWN,5.66,UP,,,,-2.58,-6.2,4.22,5.3,,
 2026-12-07,Performance: Buy,SPOT,639.6,-3.12,DOWN,-4.44,DOWN,,,,0.17,-2.86,-5.89,-4.19,,
@@ -1433,8 +1433,8 @@ Date,Category,Ticker,EntryPrice,Fwd5D_Ret%,Fwd5D_Status,Fwd10D_Ret%,Fwd10D_Statu
 2026-12-14,Golden Cross,TSLA,362.57,7.95,UP,,,,,,3.06,4.08,,,,
 2026-12-14,Golden Cross,WMT,122.6,-0.82,DOWN,,,,,,-5.71,-1.0,,,,
 2026-12-14,Performance: Strong Buy,APP,431.93,14.89,UP,,,,,,10.0,13.58,,,,
-2026-12-14,Performance: Strong Buy,AVGO,348.12,14.9,UP,,,,,,10.01,13.39,,,,
-2026-12-14,Performance: Strong Buy,BB,10.66,25.52,UP,,,,,,20.63,20.44,,,,
+2026-12-14,Performance: Strong Buy,AVGO,348.12,14.88,UP,,,,,,9.98,13.37,,,,
+2026-12-14,Performance: Strong Buy,BB,10.66,25.52,UP,,,,,,20.62,20.44,,,,
 2026-12-14,Performance: Strong Buy,BEP,35.0,3.69,UP,,,,,,-1.21,2.53,,,,
 2026-12-14,Performance: Strong Buy,COHR,252.12,12.84,UP,,,,,,7.95,10.92,,,,
 2026-12-14,Performance: Strong Buy,HACK,134.23,12.33,UP,,,,,,7.44,10.79,,,,
@@ -1511,16 +1511,14 @@ Date,Category,Ticker,EntryPrice,Fwd5D_Ret%,Fwd5D_Status,Fwd10D_Ret%,Fwd10D_Statu
 2026-12-21,Golden Cross,IBM,281.53,,,,,,,,,,,,,
 2026-12-21,Golden Cross,TSLA,391.4,,,,,,,,,,,,,
 2026-12-21,Golden Cross,WMT,121.6,,,,,,,,,,,,,
-2026-12-21,Bull Flag Watch,CRWD,256.13,,,,,,,,,,,,,
+2026-12-21,Bull Flag Watch,CRWD,256.1,,,,,,,,,,,,,
 2026-12-21,Bull Flag Watch,ZS,286.04,,,,,,,,,,,,,
 2026-12-21,Breakout Watch (EOD),ASTS,32.83,,,,,,,,,,,,,
 2026-12-21,Breakout Watch (EOD),BB,13.38,,,,,,,,,,,,,
 2026-12-21,Breakout Watch (EOD),PL,14.13,,,,,,,,,,,,,
-2026-12-21,Breakout Watch (EOD),RDDT,113.42,,,,,,,,,,,,,
+2026-12-21,Breakout Watch (EOD),VST,148.88,,,,,,,,,,,,,
 2026-12-21,Performance: Strong Buy,BB,13.38,,,,,,,,,,,,,
+2026-12-21,Performance: Strong Buy,FPS,25.55,,,,,,,,,,,,,
 2026-12-21,Performance: Buy,ASTS,32.83,,,,,,,,,,,,,
-2026-12-21,Performance: Buy,FPS,25.55,,,,,,,,,,,,,
 2026-12-21,Performance: Buy,NET,397.69,,,,,,,,,,,,,
 2026-12-21,Performance: Buy,ONDS,5.16,,,,,,,,,,,,,
-2026-12-21,Performance: Buy,QNT,66.98,,,,,,,,,,,,,
-2026-12-21,Performance: Buy,ZETA,38.81,,,,,,,,,,,,,
